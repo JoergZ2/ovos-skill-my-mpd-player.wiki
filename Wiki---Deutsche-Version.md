@@ -1,4 +1,4 @@
-<a href="https://github.com/JoergZ2/ovos-skill-my-mpd-player/wiki/Wiki---International-Version">Internationale Version</a>
+<a href="https://github.com/JoergZ2/ovos-skill-my-mpd-player/wiki">International version</a>
 ## Vorbemerkung
 <p>Dieser Skill versucht das Handling von playlisten für den Player MPD komfortabel zu gestalten. Es gibt einen sehr guten <a href="https://github.com/forslund/mpd_skill">MPD-Skill von forslund.</a> Wer keine Playlisten benutzt, sondern nur eine Musiksammlung aus Musik-Dateien benutzen möchte, sollte seinen Skill verwenden.
 Wer drei oder mehr Fragen mit ja beantworten kann, sollte diesen Skill ausprobieren:<br>
